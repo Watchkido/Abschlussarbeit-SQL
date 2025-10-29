@@ -1,0 +1,13 @@
+kredit_bewertung,letzte_zwei_ziffern_kreditbetrag,anzahl_kredite,durchschnittliche_ausfallrate
+A,25,208,0.1827
+A,50,439,0.1458
+A,75,208,0.1394
+A,00,9922,0.0949
+B,75,186,0.3441
+B,50,484,0.2459
+B,25,182,0.2363
+B,00,9599,0.1537
+C,50,332,0.3404
+C,75,90,0.2444
+C,25,107,0.2243
+C,00,5929,0.1990
