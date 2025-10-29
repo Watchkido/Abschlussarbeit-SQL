@@ -1,6 +1,6 @@
 # 🧠 Kreditrisikoanalyse & Risikoadjustiertes Pricing
 
-**Projekt eines Data Analysts – Untersuchung von Kreditvergabe, Risikoklassifikation und Preisgestaltung**
+**SQL Abschlussprojekt von Frank Albrecht – Untersuchung von Kreditvergabe, Risikoklassifikation und Preisgestaltung**
 
 ---
 
@@ -89,13 +89,13 @@ Die datengetriebene Untersuchung auf Basis des Datensatzes
 
 Auf Basis der ermittelten Muster wurden neue Risikostufen definiert:
 
-![Diagramm der neuen Risikostufen](images/neue_risikostufen.png)
+![Diagramm der neuen Risikostufen](images/Neue Risikostufen.png)
 
 ---
 
 ## 📈 Durchschnittliche Ausfallwahrscheinlichkeit nach Einkommens-Endziffer
 
-![Durchschnittliche Ausfallwahrscheinlichkeit nach Centbetrag des Einkommens](images/einkommen_endziffer.png)
+![Durchschnittliche Ausfallwahrscheinlichkeit nach Centbetrag des Einkommens](images/einkommen_endziffern.png)
 
 ---
 
